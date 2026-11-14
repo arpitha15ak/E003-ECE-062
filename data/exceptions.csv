@@ -1,0 +1,5 @@
+date,tech_id,visit_id,code,detail
+2026-10-10,TECH-04,VIS-0075,EXCESS_CLIMB,Weekly paid climb limit (5) exceeded
+2026-10-13,TECH-02,VIS-0109,GRADE_VIOLATION,Grade T1 climbed 45.0m tower (max 40m)
+2026-10-15,TECH-07,VIS-0135,UNCERTIFIED_CLIMB,Certification expired on 2026-10-14
+2026-11-01,TECH-01,,OVERTIME_LIMIT,Weekly on-site hours (60.17) exceeded 60:00 limit
