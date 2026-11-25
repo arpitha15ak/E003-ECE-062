@@ -101,7 +101,9 @@ Expected output:
 Ran 12 tests in 0.020s
 
 OK
-```
+`## Project Demo Video
+
+YouTube Demo: https://youtu.be/ypX6AHtwC_k``
 
 ---
 
@@ -116,6 +118,7 @@ OK
 7. **T1 Above 40 m:** `VIS-0109` (`TECH-02` climbing 45 m) logged as `GRADE_VIOLATION`.
 8. **Overlapping Visits & Checkout < Checkin:** Line 208 (`VIS-0207`) and Line 209 (`VIS-0208`) rejected into `errors.csv`.
 9. **Weekly Overtime Boundary (60h):** `TECH-03` works exactly 60:00 (flags `NONE`); `TECH-01` works 60:10 (flags `OVERTIME_LIMIT`).
+    
 
 ---
 
