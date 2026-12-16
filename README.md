@@ -9,6 +9,7 @@
 **Course Code:** ECE-062  
 **Domain:** Service Operations — Telecom Field Maintenance  
 **Runtime:** Python 3.10+ (Standard Library Only)
+      Video link:https://drive.google.com/file/d/1BUDly_oL3GY3Gl2xJMl0LaHfvQC_RVWc/view?usp=drivesdk 
 
 ---
 
