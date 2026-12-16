@@ -89,7 +89,7 @@ The engine executes all commands in `commands.txt` and automatically generates t
 
 ## 4. Running Unit Tests
 
-Run the full automated test suite covering all business rules and planted edge cases:
+Run the full automated test suite: 
 ```bash
 python -m unittest discover tests
 ```
@@ -102,7 +102,8 @@ Ran 12 tests in 0.020s
 
 OK
 `## Project Demo Video
-
+Watch our 5-minite project demonstration:
+[click here to watch the Demo Video]
 YouTube Demo:https://youtu.be/ypX6AHtwC_k?si=tgQx_GkbAeTltTlx
 
 ---
@@ -123,4 +124,4 @@ YouTube Demo:https://youtu.be/ypX6AHtwC_k?si=tgQx_GkbAeTltTlx
 ---
 
 ## 6. Viva Guide
-For detailed mathematical proofs, viva defense points, and midnight-crossing explanation, refer to [VIVA_PREPARATION.md](file:///C:/Users/aksha/.gemini/antigravity/scratch/E003-ECE-062/VIVA_PREPARATION.md).
+For detailed mathematical proofs, viva answers, and midnight-crossing explanation, refer to [VIVA_PREPARATION.md](file:///C:/Users/aksha/.gemini/antigravity/scratch/E003-ECE-062/VIVA_PREPARATION.md).
