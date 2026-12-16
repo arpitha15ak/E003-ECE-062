@@ -122,4 +122,5 @@ OK
 ---
 
 ## 6. Viva Guide
-For detailed mathematical proofs, viva answers, and midnight-crossing explanation, refer to [VIVA_PREPARATION.md](VIVA_PREPARATION.md)(file:///C:/Users/aksha/.gemini/antigravity/scratch/E003-ECE-062/VIVA_PREPARATION.md).
+
+For detailed mathematical proofs, viva answers, and midnight-crossing explanation, refer to [VIVA_PREPARATION.md](VIVA_PREPARATION.md).
