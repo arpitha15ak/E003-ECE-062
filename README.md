@@ -101,9 +101,9 @@ Expected output:
 Ran 12 tests in 0.020s
 
 OK
-`## Project Demo Video
-[Watch our 5-minute project demonstration](https://youtu.be/ypX6AHtwC_k?si=tgQx_GkbAeTltTlx)
+## Project Demo Video
 
+[Watch our 5-minute project demonstration](https://youtu.be/ypX6AHtwC_k)
 ---
 
 ## 5. Summary of Verified Planted Scenarios
